@@ -19,9 +19,11 @@ I'm Waldre, a freelance software developer in South Africa. I design, build and 
 | **[Fit](https://fit.waldre.co.za)** | An installable training log: gym timer, streaks, a year heatmap, weight and sleep tracking, and training groups. | Next.js · TypeScript · Prisma · SQLite · Web Push |
 | **[Household](https://royalenite.github.io/work/household)** | Shared shopping lists, a grocery price finder across SA retailers, a budget and a meal planner, with deploys that roll themselves back. | Next.js · TypeScript · SQLite · Playwright |
 | **[Clipstor](https://royalenite.github.io/work/clipstor)** | Batch-trim, compress, convert and sort screen recordings on Windows without opening an editor. | C# · .NET · WinForms · FFmpeg |
-| **[ExamPrepper](https://github.com/RoyaleNite/ExamPrepper)** | Build practice exams from five question types, then sit them as timed quizzes. | C# · .NET 7 · WinForms · SQL Server |
+| **[Seqwence](https://royalenite.github.io/work/seqwence)** | A video editor that runs on your own PC: effects, motion tracking, captions and lossless exports. | Node.js · WebGL · FFmpeg · Electron |
+| **[Entroonce](https://royalenite.github.io/work/entroonce)** | A Discord bot that plays each person's intro when they join a voice channel. | Python · discord.py · Docker |
+| **[ExamPrepper](https://github.com/RoyaleNite/ExamPrepper)** | Build practice exams from five question types, then sit them as practice tests. | C# · .NET 7 · WinForms |
 
-<sub>Shifties, Fit, Household and Clipstor are client or private products, so their source is closed. Case studies are on the <a href="https://royalenite.github.io">portfolio</a>. ExamPrepper is open source.</sub>
+<sub>Shifties, Fit, Household and Clipstor are client or private products, so their source is closed. Seqwence and Entroonce are source-available (FSL-1.1-MIT). ExamPrepper is open source. Case studies for all of them are on the <a href="https://royalenite.github.io">portfolio</a>.</sub>
 
 <br>
 
