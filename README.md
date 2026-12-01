@@ -2,7 +2,7 @@
 
 I'm Waldre Roos, a South African software developer. I design, build and run software end to end: the interface, the API, the installer and the servers under it.
 
-**[Portfolio](https://royalenite.github.io)** &nbsp;·&nbsp; **[Email](mailto:hello@waldre.co.za)** &nbsp;·&nbsp; **[Shifties](https://shifties.co.za)**
+**[Portfolio](https://royalenite.github.io)** &nbsp;·&nbsp; **[Email](mailto:hello@waldre.co.za)** &nbsp;·&nbsp; **[Shifties](https://shifties.co.za)** &nbsp;·&nbsp; **[Support my free tools](https://ko-fi.com/royalenite)**
 
 ### Now
 
