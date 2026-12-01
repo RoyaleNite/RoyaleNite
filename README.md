@@ -2,7 +2,9 @@
 
 I'm Waldre Roos, a South African software developer. I design, build and run software end to end: the interface, the API, the installer and the servers under it.
 
-**[Portfolio](https://royalenite.github.io)** &nbsp;·&nbsp; **[Email](mailto:hello@waldre.co.za)** &nbsp;·&nbsp; **[Shifties](https://shifties.co.za)** &nbsp;·&nbsp; **[Support my free tools](https://ko-fi.com/royalenite)**
+<a href="https://ko-fi.com/royalenite"><img src="assets/support.svg" alt="Support my free tools on Ko-fi" width="264" height="48"></a>
+
+**[Portfolio](https://royalenite.github.io)** &nbsp;·&nbsp; **[Email](mailto:hello@waldre.co.za)** &nbsp;·&nbsp; **[Shifties](https://shifties.co.za)**
 
 ### Now
 
@@ -90,3 +92,9 @@ I'm Waldre Roos, a South African software developer. I design, build and run sof
 **Running it** &nbsp; Docker · Linux · nginx · Cloudflare Workers · Jenkins · Playwright · Vitest
 
 <sub>Most of these are private or client products, so their code is closed; Seqwence and Entroonce are source-available and ExamPrepper is open source. The people and accounts on every screen above are made up. Each project's page on the <a href="https://royalenite.github.io">portfolio</a> has its full set of screens and how it is made.</sub>
+
+---
+
+My own tools are free. If one saves you time, you can leave a tip.
+
+<a href="https://ko-fi.com/royalenite"><img src="assets/support.svg" alt="Support my free tools on Ko-fi" width="264" height="48"></a>
